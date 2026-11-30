@@ -17,5 +17,5 @@ case "$SENDER" in
     ;;
 esac
 
-sketchybar --set "$NAME" label="$(date '+%d/%m %H:%M')" \
+sketchybar --set "$NAME" label="$(date '+%H:%M')" \
   --set "${NAME}.details" label="$(date '+%A, %d %B %Y — %H:%M')"
